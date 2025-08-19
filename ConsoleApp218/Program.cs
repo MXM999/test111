@@ -10,8 +10,9 @@ namespace ConsoleApp218
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("good");
+            Console.WriteLine("god");
             Console.WriteLine(123);
+            Console.WriteLine(5);
         }
     }
 }
