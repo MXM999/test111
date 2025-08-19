@@ -13,6 +13,7 @@ namespace ConsoleApp218
             Console.WriteLine("god");
             Console.WriteLine(123);
             Console.WriteLine(5);
+            Console.WriteLine("hello");
         }
     }
 }
